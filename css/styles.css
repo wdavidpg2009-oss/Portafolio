@@ -1,0 +1,125 @@
+/* ===== Variables (Bootstrap 5.3 soporta data-bs-theme) ===== */
+:root {
+  --marca: #39a900;          /* verde SENA */
+  --marca-oscuro: #2d8600;
+  --azul-corbata: #6e8fc4;
+  --tinta: #0f1b33;
+  --papel: #f5f7fa;
+  --bs-body-font-family: "Instrument Sans", system-ui, sans-serif;
+  --bs-body-bg: var(--papel);
+  --bs-body-color: #1c2740;
+}
+[data-bs-theme="dark"] {
+  --bs-body-bg: var(--tinta);
+  --bs-body-color: #e6ebf5;
+  --papel: #0f1b33;
+}
+
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+
+.titulo, .navbar-brand {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.text-brand { color: var(--marca) !important; }
+
+/* ===== Botones ===== */
+.btn-brand {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--marca);
+  --bs-btn-border-color: var(--marca);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--marca-oscuro);
+  --bs-btn-hover-border-color: var(--marca-oscuro);
+  --bs-btn-active-bg: var(--marca-oscuro);
+  --bs-btn-focus-shadow-rgb: 57, 169, 0;
+}
+
+/* ===== Navbar ===== */
+.nav-glass {
+  background: color-mix(in srgb, var(--bs-body-bg) 85%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--bs-border-color);
+}
+.nav-link.active { color: var(--marca) !important; font-weight: 600; }
+
+/* ===== Hero ===== */
+.hero { padding: 8rem 0 5rem; }
+.cursor { animation: parpadeo 1s steps(2) infinite; color: var(--marca); }
+@keyframes parpadeo { 50% { opacity: 0; } }
+
+.foto-marco {
+  position: relative;
+  display: inline-block;
+  padding: 10px;
+  border-radius: 999px 999px 28px 28px;
+  background: linear-gradient(160deg, var(--marca), var(--azul-corbata));
+  transition: transform .4s ease;
+}
+.foto-marco:hover { transform: rotate(-2deg) scale(1.02); }
+.foto {
+  display: block;
+  width: min(300px, 70vw);
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 999px 999px 20px 20px;
+}
+
+/* ===== Secciones ===== */
+.seccion { padding: 5rem 0; }
+.seccion-alt { background: var(--bs-tertiary-bg); }
+.titulo { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.display-3.titulo { line-height: 1.05; }
+
+.dato {
+  padding: 1rem .5rem;
+  border-left: 4px solid var(--marca);
+  background: var(--bs-tertiary-bg);
+  border-radius: 0 .5rem .5rem 0;
+}
+.dato strong { display: block; font-size: 2rem; font-family: "Bricolage Grotesque", sans-serif; }
+.dato span { font-size: .9rem; color: var(--bs-secondary-color); }
+
+/* ===== Habilidades ===== */
+.progress { height: .6rem; margin-top: .4rem; background: var(--bs-border-color); }
+.progress-bar { width: 0; background: var(--marca); transition: width 1.2s ease; }
+.habilidad.oculta { display: none; }
+
+/* ===== Proyectos ===== */
+.proyecto { transition: transform .25s ease, border-color .25s ease; }
+.proyecto:hover { transform: translateY(-6px); border-color: var(--marca); }
+
+/* ===== Línea de tiempo (la formación sí es una secuencia) ===== */
+.linea-tiempo { position: relative; padding-left: 2rem; border-left: 3px solid var(--azul-corbata); }
+.linea-tiempo li { position: relative; padding-bottom: 1.8rem; }
+.linea-tiempo li:last-child { padding-bottom: 0; }
+.linea-tiempo li::before {
+  content: "";
+  position: absolute;
+  left: calc(-2rem - 8px);
+  top: .35rem;
+  width: 13px; height: 13px;
+  border-radius: 50%;
+  background: var(--marca);
+  box-shadow: 0 0 0 4px var(--bs-body-bg);
+}
+
+/* ===== Botón volver arriba ===== */
+#btnArriba {
+  position: fixed; right: 1rem; bottom: 1rem;
+  width: 46px; height: 46px;
+  display: none;
+  z-index: 1030;
+}
+#btnArriba.visible { display: block; }
+
+/* ===== Accesibilidad ===== */
+:focus-visible { outline: 3px solid var(--azul-corbata); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

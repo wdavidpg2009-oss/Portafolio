@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>William Pico | Perfil laboral</title>
+  <meta name="description" content="Perfil laboral de William David Pico González, aprendiz de Análisis y Desarrollo de Software en el SENA.">
+
+  <!-- Bootstrap 5.3 + iconos -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Mis estilos -->
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#menu" data-bs-offset="90" tabindex="0">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top nav-glass">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">W<span class="text-brand">.</span>Pico</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#formacion">Formación</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item ms-lg-2">
+            <button id="btnTema" class="btn btn-sm btn-outline-secondary rounded-circle" type="button" aria-label="Cambiar entre modo claro y oscuro">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <header id="inicio" class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 order-2 order-lg-1">
+            <p class="text-brand fw-semibold mb-2">Hola, soy</p>
+            <h1 class="display-3 titulo mb-3">William David<br>Pico González</h1>
+            <p class="lead mb-1">Aprendiz de Análisis y Desarrollo de Software</p>
+            <p class="lead fw-semibold mb-4">Me estoy formando como <span id="typed" class="text-brand"></span><span class="cursor" aria-hidden="true">|</span></p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="#proyectos" class="btn btn-brand btn-lg">Ver mis proyectos</a>
+              <a href="#contacto" class="btn btn-outline-secondary btn-lg">Contáctame</a>
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2 text-center">
+            <div class="foto-marco">
+              <img src="img/foto.png" alt="Retrato de William Pico con traje azul y corbata" class="foto" width="320" height="392">
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="seccion">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <h2 class="titulo">Sobre mí</h2>
+          </div>
+          <div class="col-lg-7">
+            <p class="fs-5">Estoy en formación como tecnólogo en Análisis y Desarrollo de Software en el SENA. Me gusta construir páginas y aplicaciones que se vean bien y funcionen sin complicaciones.</p>
+            <p>Busco mi primera oportunidad laboral o de prácticas para aplicar lo que aprendo, trabajar en equipo y seguir creciendo como desarrollador.</p>
+            <div class="row g-3 mt-2 text-center">
+              <div class="col-4"><div class="dato"><strong class="contador" data-meta="3">0</strong><span>proyectos</span></div></div>
+              <div class="col-4"><div class="dato"><strong class="contador" data-meta="5">0</strong><span>tecnologías</span></div></div>
+              <div class="col-4"><div class="dato"><strong class="contador" data-meta="1">0</strong><span>año de formación</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="seccion seccion-alt">
+      <div class="container">
+        <h2 class="titulo mb-4">Habilidades</h2>
+
+        <div class="btn-group mb-4 flex-wrap" role="group" aria-label="Filtrar habilidades">
+          <button type="button" class="btn btn-outline-secondary active" data-filtro="todas">Todas</button>
+          <button type="button" class="btn btn-outline-secondary" data-filtro="tecnica">Técnicas</button>
+          <button type="button" class="btn btn-outline-secondary" data-filtro="blanda">Blandas</button>
+        </div>
+
+        <div class="row g-4" id="listaHabilidades">
+          <div class="col-md-6 habilidad" data-tipo="tecnica">
+            <div class="d-flex justify-content-between"><span><i class="bi bi-filetype-html me-2"></i>HTML5</span><span class="pct">85%</span></div>
+            <div class="progress" role="progressbar" aria-label="HTML5" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" data-nivel="85"></div></div>
+          </div>
+          <div class="col-md-6 habilidad" data-tipo="tecnica">
+            <div class="d-flex justify-content-between"><span><i class="bi bi-filetype-css me-2"></i>CSS3</span><span class="pct">80%</span></div>
+            <div class="progress" role="progressbar" aria-label="CSS3" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" data-nivel="80"></div></div>
+          </div>
+          <div class="col-md-6 habilidad" data-tipo="tecnica">
+            <div class="d-flex justify-content-between"><span><i class="bi bi-filetype-js me-2"></i>JavaScript</span><span class="pct">70%</span></div>
+            <div class="progress" role="progressbar" aria-label="JavaScript" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" data-nivel="70"></div></div>
+          </div>
+          <div class="col-md-6 habilidad" data-tipo="tecnica">
+            <div class="d-flex justify-content-between"><span><i class="bi bi-bootstrap me-2"></i>Bootstrap 5</span><span class="pct">75%</span></div>
+            <div class="progress" role="progressbar" aria-label="Bootstrap 5" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" data-nivel="75"></div></div>
+          </div>
+          <div class="col-md-6 habilidad" data-tipo="tecnica">
+            <div class="d-flex justify-content-between"><span><i class="bi bi-git me-2"></i>Git y GitHub</span><span class="pct">60%</span></div>
+            <div class="progress" role="progressbar" aria-label="Git y GitHub" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" data-nivel="60"></div></div>
+          </div>
+          <div class="col-md-6 habilidad" data-tipo="blanda">
+            <div class="d-flex justify-content-between"><span><i class="bi bi-people me-2"></i>Trabajo en equipo</span><span class="pct">90%</span></div>
+            <div class="progress" role="progressbar" aria-label="Trabajo en equipo" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" data-nivel="90"></div></div>
+          </div>
+          <div class="col-md-6 habilidad" data-tipo="blanda">
+            <div class="d-flex justify-content-between"><span><i class="bi bi-clock me-2"></i>Responsabilidad</span><span class="pct">90%</span></div>
+            <div class="progress" role="progressbar" aria-label="Responsabilidad" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" data-nivel="90"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="seccion">
+      <div class="container">
+        <h2 class="titulo mb-4">Proyectos</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card h-100 proyecto">
+              <div class="card-body d-flex flex-column">
+                <i class="bi bi-person-badge fs-2 text-brand"></i>
+                <h3 class="h5 mt-3">Mi perfil laboral</h3>
+                <p class="text-body-secondary">Esta página: HTML, CSS, JavaScript y Bootstrap 5.3.</p>
+                <button class="btn btn-outline-secondary mt-auto" data-bs-toggle="modal" data-bs-target="#modalProyecto"
+                  data-titulo="Mi perfil laboral"
+                  data-detalle="Página personal responsive con modo oscuro, barras de habilidades animadas, formulario validado y modal de proyectos."
+                  data-tec="HTML,CSS,JavaScript,Bootstrap 5.3">Ver detalle</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card h-100 proyecto">
+              <div class="card-body d-flex flex-column">
+                <i class="bi bi-easel fs-2 text-brand"></i>
+                <h3 class="h5 mt-3">Exposición en Canva</h3>
+                <p class="text-body-secondary">Presentación grupal sobre la filósofa Émilie du Châtelet.</p>
+                <button class="btn btn-outline-secondary mt-auto" data-bs-toggle="modal" data-bs-target="#modalProyecto"
+                  data-titulo="Exposición en Canva"
+                  data-detalle="Presentación visual hecha en equipo, con diseño, investigación y exposición oral."
+                  data-tec="Canva,Trabajo en equipo,Investigación">Ver detalle</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card h-100 proyecto">
+              <div class="card-body d-flex flex-column">
+                <i class="bi bi-plus-square-dotted fs-2 text-brand"></i>
+                <h3 class="h5 mt-3">Próximo proyecto</h3>
+                <p class="text-body-secondary">Aquí irá tu siguiente trabajo del programa.</p>
+                <button class="btn btn-outline-secondary mt-auto" data-bs-toggle="modal" data-bs-target="#modalProyecto"
+                  data-titulo="Próximo proyecto"
+                  data-detalle="Reemplaza este texto con la descripción de tu proyecto."
+                  data-tec="Por definir">Ver detalle</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMACIÓN -->
+    <section id="formacion" class="seccion seccion-alt">
+      <div class="container">
+        <h2 class="titulo mb-4">Formación</h2>
+        <ol class="linea-tiempo list-unstyled">
+          <li>
+            <h3 class="h5 mb-1">Tecnólogo en Análisis y Desarrollo de Software</h3>
+            <p class="mb-1 text-body-secondary">SENA · Ficha 3404915 · En curso</p>
+            <p class="mb-0">Programación, bases de datos, diseño web y metodologías ágiles.</p>
+          </li>
+          <li>
+            <h3 class="h5 mb-1">Bachiller</h3>
+            <p class="mb-0 text-body-secondary">Completa aquí tu colegio y año de grado.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="seccion">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <h2 class="titulo">Contacto</h2>
+            <p class="fs-5">Escríbeme y te respondo pronto.</p>
+            <ul class="list-unstyled mt-4">
+              <li class="mb-2"><i class="bi bi-envelope me-2 text-brand"></i>tu-correo@ejemplo.com</li>
+              <li class="mb-2"><i class="bi bi-geo-alt me-2 text-brand"></i>Colombia</li>
+              <li class="mb-2"><i class="bi bi-github me-2 text-brand"></i>github.com/tu-usuario</li>
+              <li><i class="bi bi-linkedin me-2 text-brand"></i>linkedin.com/in/tu-usuario</li>
+            </ul>
+          </div>
+          <div class="col-lg-7">
+            <form id="formContacto" class="needs-validation" novalidate>
+              <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="nombre" required minlength="3">
+                <div class="invalid-feedback">Escribe tu nombre (mínimo 3 letras).</div>
+              </div>
+              <div class="mb-3">
+                <label for="correo" class="form-label">Correo</label>
+                <input type="email" class="form-control" id="correo" required>
+                <div class="invalid-feedback">Escribe un correo válido.</div>
+              </div>
+              <div class="mb-3">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea class="form-control" id="mensaje" rows="4" required minlength="10" maxlength="300"></textarea>
+                <div class="d-flex justify-content-between">
+                  <div class="invalid-feedback">El mensaje debe tener al menos 10 caracteres.</div>
+                  <small class="text-body-secondary ms-auto"><span id="conteo">0</span>/300</small>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-brand btn-lg">Enviar mensaje</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 text-center text-body-secondary border-top">
+    <small>© <span id="anio"></span> William David Pico González · Hecho con Bootstrap 5.3</small>
+  </footer>
+
+  <!-- Modal de proyecto -->
+  <div class="modal fade" id="modalProyecto" tabindex="-1" aria-labelledby="modalTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="modalTitulo"></h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p id="modalDetalle"></p>
+          <div id="modalTec" class="d-flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Aviso (toast) -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="toastEnviado" class="toast text-bg-success" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">Mensaje enviado. ¡Gracias por escribirme!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+    </div>
+  </div>
+
+  <button id="btnArriba" class="btn btn-brand rounded-circle" type="button" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
